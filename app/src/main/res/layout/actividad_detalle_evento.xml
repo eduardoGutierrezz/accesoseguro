@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backround">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Imagen del Evento -->
+        <ImageView
+            android:id="@+id/imagenEvento"
+            android:layout_width="match_parent"
+            android:layout_height="430dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder_evento"
+            android:contentDescription="Imagen del evento" />
+
+        <!-- Contenido -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/textoTituloEvento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Título del Evento"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <!-- Fecha y Hora -->
+            <TextView
+                android:id="@+id/textoFechaHora"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Fecha y Hora"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Ubicación -->
+            <TextView
+                android:id="@+id/textoUbicacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Ubicación"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Precio -->
+            <TextView
+                android:id="@+id/textoPrecio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="$50.00"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Descripción -->
+            <TextView
+                android:id="@+id/textoDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="4dp"
+                android:text="Descripción del evento..."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Selector de Cantidad -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Cantidad de entradas:"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@drawable/selector_cantidad_background"
+                    android:gravity="center">
+
+                    <!-- Botón menos -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonMenos"
+                        android:layout_width="58dp"
+                        android:layout_height="48dp"
+                        android:text="-"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@color/pinkdark"
+                        app:cornerRadius="0dp"
+                        app:icon="@android:drawable/arrow_down_float"
+                        app:iconSize="12dp"
+                        app:iconTint="@color/white"/>
+
+                    <!-- Cantidad actual -->
+                    <TextView
+                        android:id="@+id/textoCantidad"
+                        android:layout_width="60dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="1"
+                        android:textColor="@color/black"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:background="@color/white" />
+
+                    <!-- Botón más -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonMas"
+                        android:layout_width="58dp"
+                        app:iconSize="12dp"
+                        android:layout_height="48dp"
+                        android:text="+"
+                        android:textColor="@color/black"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@color/pinkdark"
+                        app:cornerRadius="0dp"
+                        app:icon="@android:drawable/arrow_up_float"
+                        app:iconTint="@color/white"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Precio Total -->
+            <TextView
+                android:id="@+id/textoPrecioTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:gravity="center"
+                android:text="Total: $50.00"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <!-- Botón Comprar -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonComprarEntradas"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="24dp"
+                android:text="Comprar Entradas"
+                android:textAllCaps="false"
+                android:textSize="19sp"
+                app:backgroundTint="@color/pinkdark"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

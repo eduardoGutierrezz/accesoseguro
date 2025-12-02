@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Acceso Seguro Móvil</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="crear_cuenta">Crear cuenta nueva</string>
+    <string name="olvidaste_contraseña">¿Olvidaste tu contraseña?</string>
+    <string name="eventos_disponibles">Eventos Disponibles</string>
+    <string name="mis_boletos">Mis Boletos</string>
+    <string name="comprar_entradas">Comprar Entradas</string>
+    <string name="procesar_pago">Procesar Pago</string>
+
+</resources>
